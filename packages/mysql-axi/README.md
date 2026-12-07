@@ -9,6 +9,7 @@ npm install -g mysql-axi
 printf %s "$DB_PASSWORD" | mysql-axi auth login --profile dev --host 127.0.0.1 --user app -d shop --password-stdin
 mysql-axi                      # live overview: the server and the default database's tables
 mysql-axi find voucher         # tables and columns whose name contains 'voucher', any case
+mysql-axi databases --all       # every database with table counts and sizes
 mysql-axi tables --sort size
 mysql-axi describe orders customers
 mysql-axi query "SELECT status, COUNT(*) FROM orders GROUP BY status"
