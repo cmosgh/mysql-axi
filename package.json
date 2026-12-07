@@ -44,5 +44,10 @@
     "onlyBuiltDependencies": [
       "esbuild"
     ]
+  },
+  "readmeCheck": {
+    "inherit": {
+      "mysql-rw-axi": "mysql-axi"
+    }
   }
 }
