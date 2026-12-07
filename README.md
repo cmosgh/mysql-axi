@@ -45,7 +45,7 @@ pnpm run tokens:readme      # publish test/tokens/results/<suite>/<model>.json a
 pnpm run safety:readme      # render the safety matrix that test/integration/safety.test.ts verifies
 ```
 
-Both packages are released together: `npm version patch && git push --follow-tags` bumps the root and both packages, and the Release workflow stages both on npm for 2FA approval.
+Both packages are released together: `npm version patch && git push --follow-tags` bumps the root and both packages, and the Release workflow publishes both on npm (only from a `v*` tag, through the `npm` environment).
 
 MIT licensed.
 
